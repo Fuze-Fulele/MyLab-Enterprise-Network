@@ -1,5 +1,6 @@
 # MyLab Enterprise Network Infrastructure
 ![Network Topology](enterprise-topology.png)
+![Ping Test](ping-test.png)
 A multi-site enterprise network designed and implemented using **Cisco Packet Tracer**.
 
 ## Project Overview
